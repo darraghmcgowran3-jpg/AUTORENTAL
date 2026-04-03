@@ -1,6 +1,6 @@
 // Carousel functionality
 let currentImageIndex = 0;
-const images = ['../Assets/Images/ferrari.jpg', '../Assets/Images/lamborghini.jpg', '../Assets/Images/porsche.jpg'];
+const images = ['Assets/Images/ferrari.jpg', 'Assets/Images/lamborghini.jpg', 'Assets/Images/porsche.jpg'];
 
 function showImage(index) {
   const img = document.getElementById('carousel-image');
@@ -38,7 +38,7 @@ document.addEventListener('DOMContentLoaded', function() {
   // Add audio element for click cues
   const audioElement = document.createElement('audio');
   audioElement.id = 'clickAudio';
-  audioElement.src = '../Assets/Audio/rev.wav';
+  audioElement.src = 'Assets/Audio/rev.wav';
   audioElement.preload = 'auto';
   audioElement.style.display = 'none'; // Hide the element
   document.body.appendChild(audioElement);
@@ -95,7 +95,7 @@ function loadCarListings() {
     carItem.className = 'car-item';
 
     carItem.innerHTML = `
-      <img src="../Assets/Images/${car.image}" alt="${car.name}">
+      <img src="Assets/Images/${car.image}" alt="${car.name}">
       <h2>${car.name}</h2>
       <p>${car.price}</p>
       <button onclick="window.location.href='${car.link}'">Get a Quote</button>
